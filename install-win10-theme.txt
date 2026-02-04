@@ -1,0 +1,25 @@
+    7  sudo apt update
+   10  sudo add-apt-repository ppa:xubuntu-dev/extras
+   11  sudo apt update
+   12  sudo apt install xfce4 xfce4-goodies xfce4-panel xfce4-whiskermenu-plugin xfce4-docklike-plugin xfce4-panel-profiles
+   13  sudo apt install gtk2-engines-murrine unzip -y
+   16  wget -O ~/Win10-icons.zip https://github.com/B00merang-Artwork/Windows-10/archive/master.zip
+   17  ls /usr/share/backgrounds/xfce/
+   18  sudo wget -O /usr/share/backgrounds/xfce/Windows-10.jpg https://1.bp.blogspot.com/-pEu0ToTAMyk/XWnlO2-h6nI/AAAAAAAAYb0/U7uz1_YHqls7nOf4N0s9rP96g7jaqlWZACLcBGAs/s2560/windows_10_4k_8k_2-2560x1440.jpg
+   19  mkdir ~/.themes ~/.icons
+   20  unzip ~/Win10-icons.zip -d ~/.icons
+   21  gtk-update-icon-cache ~/.icons/Windows-10-master/
+   26  wget https://github.com/B00merang-Project/Windows-10-Dark/archive/refs/tags/3.2.1-dark.zip
+   30  mv 3.2.1-dark.zip ~/.themes/
+   31  cd ~/.themes/
+   32  unzip 3.2.1-dark.zip 
+   34  mv 3.2.1-dark.zip /home/sysadmin/
+   37  sudo apt install xrdp -y
+   38  sudo systemctl status xrdp
+   40  sudo systemctl start xrdp
+   41  echo "xfce4-session" | tee ~/.xsession
+   46  chmod +x .xsession 
+   47  sudo systemctl restart xrdp
+   48  curl -fsS https://dl.brave.com/install.sh | sh
+   49  btop
+   50  sudo apt install htop btop iftop
